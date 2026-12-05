@@ -38,6 +38,12 @@ docker logs -f app-bolt   # watch what he hears and says
 The container is limited to 2 CPU cores and 700 MB of memory so the websites on the Pi stay fast.
 Memories are kept in `data/memory.json`.
 
+To stop Bolt and free the space his container and image use (other containers on the Pi are left alone):
+
+```
+./cleanup.sh              # add --data to also delete his memories
+```
+
 Test the brain by typing instead of talking:
 
 ```
